@@ -18,6 +18,7 @@ class _HomeView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    
     return ListView.builder(
       itemCount: appMenuItems.length,
       itemBuilder: (context, index) {
@@ -35,15 +36,23 @@ class _CustomListTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    
     final colors = Theme.of(context).colorScheme;
     return ListTile(
+      
       leading: Icon(menuitem.icon, color: colors.primary),
       trailing: Icon(Icons.arrow_forward_ios_rounded, color: colors.primary),
       title: Text(menuitem.title),
       subtitle: Text(menuitem.subTitle),
 
       onTap: () {
-        //TODO: navegar a otra pantalla
+        // Navigator.of(context).push(
+        //   MaterialPageRoute(
+        //     builder: (context) => const ButtonsScreen(),
+        //     )
+        // );
+
+        Navigator.pushNamed(context, menuitem.link);
       },
     );
   }
