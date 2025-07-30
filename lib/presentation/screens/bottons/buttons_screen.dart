@@ -69,7 +69,7 @@ class _ButtonsView extends StatelessWidget {
 
             //TODO: Boton Personalizado
 
-            CustomButton(),
+            _CustomButton(),
 
             IconButton(onPressed: () {}, icon: Icon(Icons.app_registration_rounded)),
             IconButton(
@@ -89,7 +89,7 @@ class _ButtonsView extends StatelessWidget {
 }
 
 
-class CustomButton extends StatelessWidget {
+class _CustomButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
