@@ -39,9 +39,16 @@ const appMenuItems = <MenuItem>[
     ),
 
     MenuItem(
-      title: 'Snackbars y dialogos',
+      title: 'Snackbars y dialogs',
       subTitle: 'Indicadores en pantalla',
       link: '/snackbars',
       icon: Icons.info_outline,
+    ),
+
+    MenuItem(
+      title: 'Animated Containers',
+      subTitle: 'Statefull widget animado',
+      link: '/animated',
+      icon: Icons.check_box_outline_blank_rounded,
     ),
   ];
