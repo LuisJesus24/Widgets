@@ -50,6 +50,14 @@ import 'package:widgets_app/presentation/screens/screens.dart';
       
       
     ),
+
+    GoRoute(
+      path: '/ui-controls',
+      name: UiControlsScreen.name,
+      builder: (context, state) => const UiControlsScreen(),
+      
+      
+    ),
   ],
 );
 
