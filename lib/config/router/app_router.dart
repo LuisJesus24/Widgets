@@ -34,6 +34,14 @@ import 'package:widgets_app/presentation/screens/screens.dart';
       
       
     ),
+
+    GoRoute(
+      path: '/snackbars',
+      name: SnackbarScreen.name,
+      builder: (context, state) => const SnackbarScreen(),
+      
+      
+    ),
   ],
 );
 
