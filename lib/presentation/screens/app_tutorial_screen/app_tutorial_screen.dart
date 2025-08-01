@@ -74,7 +74,7 @@ class _AppTutorialScreenState extends State<AppTutorialScreen> {
             physics: BouncingScrollPhysics(),
             children: slides
                 .map(
-                  (slideData) => _slide(
+                  (slideData) => _Slide(
                     title: slideData.title,
                     caption: slideData.caption,
                     imageUrl: slideData.imageUrl,
@@ -112,12 +112,12 @@ class _AppTutorialScreenState extends State<AppTutorialScreen> {
   }
 }
 
-class _slide extends StatelessWidget {
+class _Slide extends StatelessWidget {
   final String title;
   final String caption;
   final String imageUrl;
 
-  const _slide({
+  const _Slide({
     required this.title,
     required this.caption,
     required this.imageUrl,

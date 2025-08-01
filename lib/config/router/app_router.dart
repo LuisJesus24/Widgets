@@ -66,6 +66,14 @@ import 'package:widgets_app/presentation/screens/screens.dart';
       
       
     ),
+
+    GoRoute(
+      path: '/infinite',
+      name: InfiniteScrollScreen.name,
+      builder: (context, state) => const InfiniteScrollScreen(),
+      
+      
+    ),
   ],
 );
 
