@@ -18,6 +18,13 @@ class MenuItem {
 
 const appMenuItems = <MenuItem>[
     MenuItem(
+      title: 'Counter Screen',
+      subTitle: 'Pantalla contador',
+      link: '/counter-screen',
+      icon: Icons.add,
+    ),
+
+    MenuItem(
       title: 'Botones',
       subTitle: 'Varios botones en Flutter',
       link: '/buttons',
@@ -72,4 +79,13 @@ const appMenuItems = <MenuItem>[
       link: '/infinite',
       icon: Icons.list_alt_rounded,
     ),
+
+    MenuItem(
+      title: 'Cambiar tema',
+      subTitle: 'Cambiar tema de la aplicacion',
+      link: '/theme-changer',
+      icon: Icons.color_lens_outlined,
+    ),
+
+    
   ];
